@@ -15,12 +15,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/opennotes-app/opennotes.git"
+    "url": "git+https://github.com/amaurylacalmette-ui/OpenNotes.git"
   },
   "bugs": {
-    "url": "https://github.com/opennotes-app/opennotes/issues"
+    "url": "https://github.com/amaurylacalmette-ui/OpenNotes/issues"
   },
-  "homepage": "https://github.com/opennotes-app/opennotes#readme",
+  "homepage": "https://github.com/amaurylacalmette-ui/OpenNotes#readme",
   "engines": {
     "node": ">=20"
   },
